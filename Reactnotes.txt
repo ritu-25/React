@@ -1,0 +1,17 @@
+npm = node package manager 
+
+npx = node package executer 
+
+how to create react app = npx create-react-app appname (its called utility)
+
+dir = to check all folder directory 
+
+npm run start =  Starts the development server.
+
+npm run build = Bundles the app into static files for production.
+
+npm test = Starts the test runner.
+
+npm run eject = Removes this tool and copies build dependencies, configuration files
+                and scripts into the app directory. If you do this, you can’t go back!
+

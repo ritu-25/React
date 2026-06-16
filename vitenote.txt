@@ -1,0 +1,9 @@
+npm create vite@latest 
+
+cd project name
+
+npm install = it have not node modules so "npm install"/ "npm i" install all node modules
+
+npm run dev = to start the server 
+
+npm run build 
